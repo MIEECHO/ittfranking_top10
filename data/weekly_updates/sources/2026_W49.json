@@ -1,0 +1,12 @@
+{
+  "week": "2026-W49",
+  "publication_date": "2026-11-30",
+  "publisher": "WTT official Weibo account",
+  "readable_post_url": "https://www.sina.cn/news/detail/5370983285526673.html",
+  "method": "All twenty Butterfly rows visually cross-checked against the dated WTT top-ten posters.",
+  "cross_check_url": "https://butterflyonline.com/world-top-20/",
+  "images": {
+    "men": {"url": "https://wx1.sinaimg.cn/middle/008fmYuqly8ijka0qproej30u011iahr.jpg", "file": "2026_W49_men.jpg"},
+    "women": {"url": "https://wx4.sinaimg.cn/middle/008fmYuqly8ijka0sflrcj30u011igso.jpg", "file": "2026_W49_women.jpg"}
+  }
+}
