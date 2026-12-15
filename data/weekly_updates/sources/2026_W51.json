@@ -1,0 +1,17 @@
+{
+  "week": "2026-W51",
+  "publication_date": "2026-12-14",
+  "publisher": "WTT official Weibo account",
+  "readable_post_url": "https://www.sina.cn/news/detail/5376056649059478.html",
+  "method": "All twenty ranks, names and points visually verified against the dated WTT top-ten posters.",
+  "images": {
+    "men": {
+      "url": "https://wx2.sinaimg.cn/middle/008fmYuqly8ik0gos2mw2j30u011ijz7.jpg",
+      "file": "2026_W51_men.jpg"
+    },
+    "women": {
+      "url": "https://wx2.sinaimg.cn/middle/008fmYuqly8ik0gotqkw0j30u011idmw.jpg",
+      "file": "2026_W51_women.jpg"
+    }
+  }
+}
